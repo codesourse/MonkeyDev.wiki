@@ -4,29 +4,29 @@
 使用工具前确保如下几点:
 
 ## 安装最新的theos
-sudo git clone --recursive https://github.com/theos/theos.git /opt/theos
+`sudo git clone --recursive https://github.com/theos/theos.git /opt/theos`
 安装ldid(如安装theos过程安装了ldid，跳过)
-brew install ldid
+`brew install ldid`
 配置免密码登录越狱设备(如果没有越狱设备，跳过)
-ssh-keygen -t rsa -P ''
-ssh-copy-id -i /Users/username/.ssh/id_rsa root@ip
+`ssh-keygen -t rsa -P ''`
+`ssh-copy-id -i /Users/username/.ssh/id_rsa root@ip`
 或者安装sshpass自己设置密码:
 
-brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb
+`brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb`
 ## 安装
 你可以通过以下命令选择指定的Xcode进行安装:
 
-sudo xcode-select -s /Applications/Xcode-beta.app
+`sudo xcode-select -s /Applications/Xcode-beta.app`
 默认安装的Xcode为:
 
 xcode-select -p
 执行安装命令:
 
-sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/codesourse/MonkeyDev/master/bin/md-install)"
+`sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/codesourse/MonkeyDev/master/bin/md-install)"`
 ## 卸载
-sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/codesourse/MonkeyDev/master/bin/md-uninstall)"
+`sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/codesourse/MonkeyDev/master/bin/md-uninstall)"`
 ## 更新
 如果没有发布特殊说明，使用如下命令更新即可:
 
-sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/codesourse/MonkeyDev/master/bin/md-update)"
+`sudo /bin/sh -c "$(curl -fsSL https://raw.githubusercontent.com/codesourse/MonkeyDev/master/bin/md-update)"`
 安装/更新之后重启下Xcode再新建项目。
