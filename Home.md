@@ -5,11 +5,16 @@
 
 ## 安装最新的theos
 `sudo git clone --recursive https://github.com/theos/theos.git /opt/theos`
+
 安装ldid(如安装theos过程安装了ldid，跳过)
+
 `brew install ldid`
+
 配置免密码登录越狱设备(如果没有越狱设备，跳过)
+
 `ssh-keygen -t rsa -P ''`
 `ssh-copy-id -i /Users/username/.ssh/id_rsa root@ip`
+
 或者安装sshpass自己设置密码:
 
 `brew install https://raw.githubusercontent.com/kadwanev/bigboybrew/master/Library/Formula/sshpass.rb`
